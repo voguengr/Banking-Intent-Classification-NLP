@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# macOS files
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
+
+# Dataset and cache files
+data/
+.cache/
+
+# Saved model weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Logs
+*.log
